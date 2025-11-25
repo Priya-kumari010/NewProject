@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  caption {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+  /* Nested table styling */
+  .nested-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .nested-table th, .nested-table td {
+    border: 1px solid #ddd;
+    padding: 5px;
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <caption>*Monthly Sales Report*</caption>
+  <thead>
+    <tr>
+      <th colspan="2">Department</th>
+      <th>Total Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2">Electronics</td>
+      <td>Computers</td>
+      <td>\$10,000</td>
+    </tr>
+    <tr>
+      <!-- Rowspan from above continues here -->
+      <td>Phones</td>
+      <td>\$8,000</td>
+    </tr>
+    <tr>
+      <td>Clothing</td>
+      <td colspan="2">
+        <!-- Nested Table -->
+        <table class="nested-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Sales</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Men's</td>
+              <td>\$5,000</td>
+            </tr>
+            <tr>
+              <td>Women's</td>
+              <td>\$7,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
